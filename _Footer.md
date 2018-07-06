@@ -1,0 +1,1 @@
+© 2018 [Book Industry Communication](http://www.bic.org.uk)
