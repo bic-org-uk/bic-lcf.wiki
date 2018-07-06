@@ -13,5 +13,7 @@ Here you can find information about the BIC LCF standard, including resources to
 * [Under-development: 1.0.1](../tree/master/lcf-schema/src/main/resources)
 
 ## Other resources
+* [Issues](../issues)
 * [FAQ](FAQ)
+* [Sample Client Code](../tree/master/lcf-samples/client)
 * [Reference Server](https://lcf.ceridwen.com)
