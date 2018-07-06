@@ -1,13 +1,15 @@
-**Welcome to the BIC Library Communication Framework wiki.**
+# Welcome to the BIC Library Communication Framework wiki
 
 Here you can find information about the BIC LCF standard, including resources to assist you with implementing the standard for your library solution.  
 
-LCF 1.0.1. Specification can currently be found [here](../tree/import-wiki/docs)
+***
 
-**Planning on asking questions or contributing?** 
+## LCF Documentation
+* [1.0.1](../tree/import-wiki/docs)
 
-Please make sure that your GitHub profile says something about your interest in LCF, perhaps which company you're working for or similar. This helps us correctly categorise our responses to questions and our feedback.
+## LCF Schema
+* [1.0.1](../tree/master/lcf-schema/src/main/resources)
 
-**Is there anything you'd like to do using LCF?**
-
-If there are any business processes that you're looking to implement using LCF, but perhaps are unsure how to do so, please [raise an issue](../issues). This allows us to review your needs and assist you with getting going.
+## Other resources
+* [FAQ](FAQ)
+* [Reference Server](https://lcf.ceridwen.com)
