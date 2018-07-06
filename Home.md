@@ -2,7 +2,7 @@
 
 Here you can find information about the BIC LCF standard, including resources to assist you with implementing the standard for your library solution.  
 
-Documentation can currently be found [here](../tree/import-wiki/docs)
+LCF 1.0.1. Specification can currently be found [here](../tree/import-wiki/docs)
 
 **Planning on asking questions or contributing?** 
 
