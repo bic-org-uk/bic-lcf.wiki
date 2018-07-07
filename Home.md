@@ -19,3 +19,4 @@ Here you can find information about the BIC LCF standard, including resources to
 * [FAQ](FAQ)
 * [Sample Client Code](../tree/master/lcf-samples/client)
 * [Reference Server](https://lcf.ceridwen.com)
+* Twitter: [@bic_lcf](http://twitter.com/bic_lcf), please follow us!
