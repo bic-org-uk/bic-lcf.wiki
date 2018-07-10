@@ -12,7 +12,6 @@ Note: documentation changes can be made using the online github editor. Select t
 Ad hoc schema updates
 ---------------------
 This might be used for minor schema updates (e.g. typographic errors) for which creating an issue would be overkill.
-This is the preferred workflow.
 1. Create branch off develop called schema-*yyyymmddhhmm*. (This can be done in github by first selecting the develop branch in the branch dropdown, and then entering the name of the new branch in the branch dropdown).
 2. Make changes as required in the schema-*yyyymmddhhmm* branch
 3. Create a Pull request from the schema-*yyyymmddhhmm* branch to the develop branch, and assign a reviewer
@@ -21,7 +20,6 @@ This is the preferred workflow.
 Ad hoc documentation updates
 ----------------------------
 This might be used for minor documentation updates (e.g. typographic errors) for which creating an issue would be overkill.
-This is the preferred workflow.
 1. Create branch off develop called docs-*yyyymmddhhmm*. (This can be done in github by first selecting the develop branch in the branch dropdown, and then entering the name of the new branch in the branch dropdown).
 2. Make changes as required in the docs-*yyyymmddhhmm* branch
 3. Create a Pull request from the docs-*yyyymmddhhmm* branch to the develop branch, and assign a reviewer
