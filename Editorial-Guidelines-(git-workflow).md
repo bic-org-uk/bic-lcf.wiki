@@ -20,7 +20,7 @@ This is the preferred workflow.
 
 Ad hoc documentation updates
 ----------------------------
-This might be used for minor schema updates (e.g. typographic errors) for which creating an issue would be overkill.
+This might be used for minor documentation updates (e.g. typographic errors) for which creating an issue would be overkill.
 This is the preferred workflow.
 1. Create branch off develop called docs-*yyyymmddhhmm*. (This can be done in github by first selecting the develop branch in the branch dropdown, and then entering the name of the new branch in the branch dropdown).
 2. Make changes as required in the docs-*yyyymmddhhmm* branch
