@@ -44,6 +44,8 @@ Known references to version which need to be checked\updated before release.
 | File | Line No. | Example Content | Comment |
 | ---- | -------- | --------------- | ------- |
 | lcf-schema/pom.xml | 22 | <version>1.0.1-SNAPSHOT</version> | Remove -SNAPSHOT before merging into master, add -SNAPSHOT before merging into develop |
+| lcf-schema/pom.xml | 25 | Implementation of the JAXB bindings for the BIC LCF Version 1.0.1 XML Schemas | |
+| lcf-schema/src/main/resources/lcf-v1.0-codelists.xsd | 16 | <xs:documentation source="https://bic-org-uk.github.io/bic-lcf/LCF-CodeLists#Issue">2</xs:documentation> | |
 | docs/_config.yml | 3 | title: LCF v1.0.1 | |
 | docs/index.md | 13 | ### Version 1.0.1 | |
 | docs/index.md | 15 | ### FINAL DRAFT, 12 July 2018 | Remove any DRAFT note before merging into master |
