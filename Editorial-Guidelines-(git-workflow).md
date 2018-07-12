@@ -27,13 +27,13 @@ This might be used for minor documentation updates (e.g. typographic errors) for
 
 Publishing a new version
 ------------------------
-1. Create branch off develop called releasing-*n.n.n* where *n.n.n* is the version to be released.
+1. Create branch off develop called releasing-v*n.n.n* where *n.n.n* is the version to be released.
 2. Check that the version stamps and links are correct, making changes as required (see checklist below)
-3. Create pull request to merge releasing-*n.n.n* into the master branch, and assign a reviewer
+3. Create pull request to merge releasing-v*n.n.n* into the master branch, and assign a reviewer
 4. Once review is approved, merge the changes into the master branch
-5. Create a github release on master with the tag name v*n.n.n*
+5. Create a github release on master with the tag name v*n.n.n*, human readable title "LCF Version n.n.n"
 5. Once merged into master, update the version stamps and links to the next version (see checklist below)
-6. Create pull request to merge releasing-*n.n.n* into the develop branch, and assign a reviewer
+6. Create pull request to merge releasing-v*n.n.n* into the develop branch, and assign a reviewer
 7. Once review is approved, merge the changes into the develop branch
 8. Update the wiki Home page with the new version of the release standard, and add an historic link to the recently superseded version 
 
