@@ -44,26 +44,27 @@ Known references to version which need to be checked\updated before release.
 | File | Line No. | Example Content | Comment |
 | ---- | -------- | --------------- | ------- |
 | lcf-schema/pom.xml | 22 | <version>1.0.1-SNAPSHOT</version> | Remove -SNAPSHOT before merging into master, add -SNAPSHOT before merging into develop |
-| docs/_config.yml | 3 | title: LCF 1.0.1 | |
-| docs/index.md | 13 | *Version 1.0.1* | |
-| docs/LCF-DataFrameworks.md | 13 | *Version 1.0.1* | |
-| docs/LCF-DataFrameworks.md | 15 | *FINAL DRAFT, 05 July 2018* | Remove any DRAFT note before merging into master |
+| docs/_config.yml | 3 | title: LCF v1.0.1 | |
+| docs/index.md | 13 | ### Version 1.0.1 | |
+| docs/index.md | 15 | ### FINAL DRAFT, 12 July 2018 | Remove any DRAFT note before merging into master |
+| docs/LCF-DataFrameworks.md | 13 | ### Version 1.0.1 | |
+| docs/LCF-DataFrameworks.md | 15 | ### FINAL DRAFT, 05 July 2018 | Remove any DRAFT note before merging into master |
 | docs/LCF-CodeLists.md | 2 | title: LCF v1.0.1 Code Lists | |
-| docs/LCF-CodeLists.md | 15 | *Issue 2* | |
-| docs/LCF-CodeLists.md | 17 | *FINAL DRAFT, 05 July 2018* | Remove any DRAFT note before merging into master | 
+| docs/LCF-CodeLists.md | 15 | ### Issue 2 | |
+| docs/LCF-CodeLists.md | 17 | ### FINAL DRAFT, 05 July 2018 | Remove any DRAFT note before merging into master | 
 | docs/LCF-InformationEntityXMLBindings.md | 2 | title: LCF v1.0.1 Information Entities XML bindings | |
-| docs/LCF-InformationEntityXMLBindings.md | 15 | *Version 1.0.1* | |
-| docs/LCF-InformationEntityXMLBindings.md | 17 | *FINAL DRAFT, 05 July 2018* |  Remove any DRAFT note before merging into master |
+| docs/LCF-InformationEntityXMLBindings.md | 15 | ### Version 1.0.1 | |
+| docs/LCF-InformationEntityXMLBindings.md | 17 | ### FINAL DRAFT, 05 July 2018 |  Remove any DRAFT note before merging into master |
 | docs/LCF-InformationEntityXMLBindings.md | 35 | An XML schema that corresponds to this specification is available at [https://github.com/bic-org-uk/bic-lcf/bic-lcf/tree/v1.0.1/lcf-schema/src/main/resources](https://github.com/bic-org-uk/bic-lcf/bic-lcf/tree/v1.0.1/lcf-schema/src/main/resources). | The v*n.n.n* tag may not yet exist |
 | docs/LCF-RESTWebServiceSpecification.md | 2 | title: LCF v1.0.1 REST Web Services Implementation | |
-| docs/LCF-RESTWebServiceSpecification.md | 15 | *Version 1.0.1* | |
-| docs/LCF-RESTWebServiceSpecification.md | 17 | *FINAL DRAFT, 05 July 2018* | Remove any DRAFT note before merging into master |
+| docs/LCF-RESTWebServiceSpecification.md | 15 | ### Version 1.0.1 | |
+| docs/LCF-RESTWebServiceSpecification.md | 17 | ### FINAL DRAFT, 05 July 2018 | Remove any DRAFT note before merging into master |
 | docs/LCF-AuthenticationAuthorisation.md | 2 | title: LCF v1.0.1 REST Authentication and Authorisation | |
-| docs/LCF-AuthenticationAuthorisation.md | 15 | *Version 1.0.1* | |
-| docs/LCF-AuthenticationAuthorisation.md | 17 | *FINAL DRAFT, 05 July 2018* | Remove any DRAFT note before merging into master |
+| docs/LCF-AuthenticationAuthorisation.md | 15 | ### Version 1.0.1 | |
+| docs/LCF-AuthenticationAuthorisation.md | 17 | ### FINAL DRAFT, 05 July 2018 | Remove any DRAFT note before merging into master |
 | docs/LCF-ImplementationProfiles.md | 2 | title: LCF v1.0.1 Implementation Profiles |  |
-| docs/LCF-ImplementationProfiles.md | 15 | *Issue 1* | |
-| docs/LCF-ImplementationProfiles.md | 17 | *FINAL DRAFT, 05 July 2018* | Remove any DRAFT note before merging into master |
+| docs/LCF-ImplementationProfiles.md | 15 | ### Issue 1 | |
+| docs/LCF-ImplementationProfiles.md | 17 | ### FINAL DRAFT, 05 July 2018 | Remove any DRAFT note before merging into master |
 
 
 
