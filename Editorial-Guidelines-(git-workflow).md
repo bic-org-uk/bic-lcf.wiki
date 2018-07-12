@@ -57,7 +57,7 @@ Known references to version which need to be checked\updated before release.
 | docs/LCF-InformationEntityXMLBindings.md | 2 | title: LCF v1.0.1 Information Entities XML bindings | |
 | docs/LCF-InformationEntityXMLBindings.md | 15 | ### Version 1.0.1 | |
 | docs/LCF-InformationEntityXMLBindings.md | 17 | ### FINAL DRAFT, 05 July 2018 |  Remove any DRAFT note before merging into master |
-| docs/LCF-InformationEntityXMLBindings.md | 35 | An XML schema that corresponds to this specification is available at [https://github.com/bic-org-uk/bic-lcf/tree/v1.0.1/lcf-schema/src/main/resources](https://github.com/bic-org-uk/bic-lcf/tree/v1.0.1/lcf-schema/src/main/resources). | The v*n.n.n* tag may not yet exist |
+| docs/LCF-InformationEntityXMLBindings.md | 35 | An XML schema that corresponds to this specification is available at [https://github.com/bic-org-uk/bic-lcf/tree/v1.0.1/lcf-schema/src/main/resources](https://github.com/bic-org-uk/bic-lcf/tree/v1.0.1/lcf-schema/src/main/resources). | The v*n.n.n* tag may not yet exist. Use https://github.com/bic-org-uk/bic-lcf/tree/develop/lcf-schema/src/main/resources whilst in draft |
 | docs/LCF-RESTWebServiceSpecification.md | 2 | title: LCF v1.0.1 REST Web Services Implementation | |
 | docs/LCF-RESTWebServiceSpecification.md | 15 | ### Version 1.0.1 | |
 | docs/LCF-RESTWebServiceSpecification.md | 17 | ### FINAL DRAFT, 05 July 2018 | Remove any DRAFT note before merging into master |
