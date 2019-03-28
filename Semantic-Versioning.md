@@ -10,12 +10,12 @@ However, as this specification is not an API, there will necessarily be some fle
 
 # PATCH
 
-**PATCH **updates will be for resolving what are clearly errors in the documentation, or for clarifications which do not change the technical specification. The exception is that PATCH updates may make a non-backwards compatible change to the XML Schema files, where due to an error the schema does not match the Data Frameworks and XML Binding documentation.
+**PATCH** updates will be for resolving what are clearly errors in the documentation, or for clarifications which do not change the technical specification. The exception is that PATCH updates may make a non-backwards compatible change to the XML Schema files, where due to an error the schema does not match the Data Frameworks and XML Binding documentation.
 
 # MINOR
 
-**MINOR **updates will add functionality in a backwards compatible manner. This may include the addition of optional\non-mandatory elements to the data model. Clients and Servers should expect unknown elements in XML messages, but these elements would be optional and safe to ignore.
+**MINOR** updates will add functionality in a backwards compatible manner. This may include the addition of optional\non-mandatory elements to the data model. Clients and Servers should expect unknown elements in XML messages, but these elements would be optional and safe to ignore.
 
 # MAJOR
 
-**MAJOR **updates will include changes which are not backwards compatible, and as a result will use different namespaces and web-service endpoints.
+**MAJOR** updates will include changes which are not backwards compatible, and as a result will use different namespaces and web-service endpoints.
