@@ -10,7 +10,7 @@ However, as this specification is not an API, there will necessarily be some fle
 
 # PATCH
 
-**PATCH** updates will be for resolving what are clearly errors in the documentation, or for clarifications which do not change the technical specification. The exception is that PATCH updates may make a non-backwards compatible change to the XML Schema files, where due to an error the schema does not match the Data Frameworks and XML Binding documentation.
+**PATCH** updates will resolve what are clearly errors in the documentation, or provide clarifications which do not change the technical specification. Whilst this will try to be backwards compatible this may not be the case if fixing what is clearly an error in the documentation where the original intent is clear (e.g. a spelling error in a data element name), or when fixing an error where the XML schema does not match the data framework or XML binding documentation.
 
 # MINOR
 
