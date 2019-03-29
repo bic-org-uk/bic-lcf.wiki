@@ -14,7 +14,7 @@ However, as this specification is not an API, there will necessarily be some fle
 
 # MINOR
 
-**MINOR** updates will add functionality in a backwards compatible manner. This may include the addition of optional\non-mandatory elements to the data model. Clients and Servers should expect unknown elements in XML messages, but these elements would be optional and safe to ignore.
+**MINOR** updates will add functionality in a backwards compatible manner. This may include the addition of new entries into code-lists or the additional of optional\non-mandatory elements to the data model. Clients and Servers should expect unknown elements in XML messages, but these elements would be optional and safe to ignore.
 
 # MAJOR
 
