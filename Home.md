@@ -5,13 +5,13 @@ Here you can find information about the BIC LCF standard, including resources to
 ***
 
 ## LCF Documentation
-* [Version 1.0.1 (Current release)](https://bic-org-uk.github.io/bic-lcf/)
-* [Version 1.0.2 (Under development)](../tree/develop/docs)
+* [Version 1.1.0 (Current release)](https://bic-org-uk.github.io/bic-lcf/)
+* [Version 1.2.0 (Under development)](../tree/develop/docs)
 * [Version 1.0.0 (Historic)](../releases/tag/lcf-1.0)
 
 ## LCF Schema
-* [Version 1.0.1 (Current release)](../tree/master/lcf-schema/src/main/resources)
-* [Version 1.0.2 (Under development)](../tree/develop/lcf-schema/src/main/resources)
+* [Version 1.1.0 (Current release)](../tree/master/lcf-schema/src/main/resources)
+* [Version 1.2.0 (Under development)](../tree/develop/lcf-schema/src/main/resources)
 * [Version 1.0.0 (Historic)](../tree/lcf-1.0/lcf-schema/src/main/resources)
 
 ## Other resources
