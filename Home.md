@@ -5,7 +5,7 @@ Here you can find information about the BIC LCF standard, including resources to
 ***
 
 ## LCF Documentation
-* [Version 1.2.0 (Current development)](https://bic-org-uk.github.io/bic-lcf/)
+* [Version 1.2.0 (Current release)](https://bic-org-uk.github.io/bic-lcf/)
 * [Version 1.x.x (Under development)](../tree/develop/docs)
 * [Version 1.1.0 (Previous release)](../releases/tag/v1.1.0)
 * [Version 1.0.1 (Historic)](../releases/tag/v1.0.1)
